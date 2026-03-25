@@ -1,4 +1,4 @@
-![alt text](https://github.com/mo-hassann/my-portfolio/blob/master/public/projects-imgs/social.png)
+![alt text](https://github.com/HabeeebRehman/Zap/blob/master/public/app-img-1.png)
 # Social Media App
 
 A modern social media application built using Next.js, Hono, Drizzle ORM, and React Query. This app allows users to connect, share posts, and engage with a community.
